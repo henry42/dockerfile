@@ -58,7 +58,7 @@ install_bouncer() {
     cp -R "$LUA_MOD_DIR/templates/." "$DATA_PATH/templates/"
 
     # Alpine's nginx.conf already loads dynamic modules. http.d is inside http {}.
-    luarocks-5.1 --tree=/usr/local install lua-resty-http 0.17.1-0
+    luarocks-5.1 --tree=/usr/local install lua-resty-http 0.18.0-0
     luarocks-5.1 --tree=/usr/local install lua-cjson 2.1.0.10-1
 }
 
